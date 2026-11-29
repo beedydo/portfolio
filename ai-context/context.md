@@ -21,7 +21,7 @@ last_updated: 2026-11
 
 ## Work (details in ../case-studies/)
 1. Self-service automation platform — four GitLab CI pipelines that put audit controls inside AAP
-2. Observability ops automation — discovery with operators, SNMP, API-driven ActiveGate updates, OS patching
+2. Observability ops automation — discovery with operators, SNMP, API-driven ActiveGate updates, OS patching with Nutanix recovery points, reusable onboarding method
 3. AI-assisted Terraform codification — Resource Explorer + LLM + `terraform plan` correctness loop; 3-tier refactor
 4. AI docs-as-code — Claude Code skill + 7-job GitLab pipeline with guardrails
 5. Serverless ingestion pipeline — 10 AWS services, all Terraform

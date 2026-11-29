@@ -40,6 +40,9 @@ Full matrix with links to proof: [skills/README.md](skills/README.md)
 - Claude Certified Architect – Foundations (in progress)
 
 ## Other Projects
+- Platform pitch deck: automation as a managed service for public-sector teams, with speaker notes
+- Compliance scanning from AAP: Chef InSpec hardening-benchmark profiles run inside an Execution Environment
+- Team briefing on Red Hat Ansible Automates 2026: AAP 2.6 features, roadmap, policy as code
 - [Terraform x Ansible: AWS bastion](https://github.com/beedydo/terraform-ansible-aws-bastion)
 - [AIOps with Ansible and OpenShift AI](https://github.com/beedydo/AIOps-for-Error-Remediation)
 

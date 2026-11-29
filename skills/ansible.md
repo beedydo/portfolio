@@ -17,6 +17,7 @@ last_updated: 2026-11
 
 ## Depth
 - AAP architecture: controller, execution nodes, instance groups, Private Automation Hub, Execution Environments, organisations, RBAC
+- Pre-change backups through hypervisor APIs (Nutanix Prism Central, `nutanix.ncp`)
 - Inventories, credentials, custom credential types, job templates, surveys, workflows
 - Configuration as code with `infra.aap_configuration`
 - Playbooks, roles, handlers, filters, Jinja2, privilege-escalation troubleshooting
